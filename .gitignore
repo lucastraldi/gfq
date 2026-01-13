@@ -1,0 +1,11 @@
+# Visual Studio / VS Code temporários
+.vs/
+bin/
+obj/
+
+# Node.js
+node_modules/
+.env
+
+# Aspire
+appsettings.Development.json

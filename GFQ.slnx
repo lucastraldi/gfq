@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GFQ.WebAPI/GFQ.WebAPI.csproj" />
+    <Project Path="src/GFQ.Client/GFQ.Client.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Folder Name="/aspire/">
+    <Project Path="aspire/GFQ.AppHost/GFQ.AppHost.csproj" />
+    <Project Path="aspire/GFQ.ServiceDefaults/GFQ.ServiceDefaults.csproj" />
+  </Folder>
+</Solution>

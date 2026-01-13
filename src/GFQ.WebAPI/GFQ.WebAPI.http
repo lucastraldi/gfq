@@ -1,0 +1,6 @@
+@GFQ.WebAPI_HostAddress = http://localhost:5052
+
+GET {{GFQ.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
